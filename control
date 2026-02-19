@@ -1,0 +1,11 @@
+Package: com.local.geomaskpro
+Name: GeoMask Pro Enabler
+Depends: mobilesubstrate
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Enables GeoMask Pro features
+Maintainer: Local
+Author: Local
+Section: Tweaks
+
+
